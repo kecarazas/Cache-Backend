@@ -23,7 +23,7 @@ services:
 
   # ===== Backend Spring Boot =====
   backend:
-    build: ../../Downloads/fullstack/cache-backend-commits/41-docker-compose
+    build: .
     container_name: cache-backend
     depends_on:
       mysql:
